@@ -1,0 +1,7 @@
+CREATE DATABASE employees;
+USE employees;
+
+CREATE TABLE emp (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100)
+);

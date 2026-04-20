@@ -1,0 +1,9 @@
+<h1>Employee Portal</h1>
+<button onclick="load()">Load Employees</button>
+<script>
+async function load() {
+  let res = await fetch('http://backend:5000/employees');
+  let data = await res.json();
+  console.log(data);
+}
+</script>
